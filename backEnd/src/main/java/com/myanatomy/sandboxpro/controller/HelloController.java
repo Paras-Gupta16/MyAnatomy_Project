@@ -6,6 +6,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/app")
+@CrossOrigin(origins = "http://localhost:3000")
 public class HelloController {
 
     @Autowired
